@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>لوحة الإنجازات — المنصة</title>
+	<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<main class="center">
+		<section class="card">
+			<header class="topbar">
+				<div class="topbar-left">
+					<div class="brand-small">المنصة</div>
+				</div>
+				<nav class="topbar-nav">
+					<a href="home page .html" class="top-link">الإنجازات</a>
+					<a href="contact.html" class="top-link">تواصل معنا</a>
+					<a href="add-campaign.html" class="top-link">إضافة تبرع</a>
+					<a href="index.html" class="top-link">تسجيل الدخول</a>
+				</nav>
+			</header>
+			<div id="guest-area">
+				<h1 class="brand">لوحة الإنجازات</h1>
+				<p class="muted">هنا تظهر الحملات والإنجازات التي تم تنفيذها عبر المنصة — سجل للمتابعة أو عرض القائمة أدناه.</p>
+				<p><a href="index.html">العودة للرئيسية</a> • <a href="register.html">التسجيل</a></p>
+			</div>
+
+			<div id="user-area" class="hidden">
+				<div class="welcome-row">
+					<div id="animated-word" aria-hidden="true" class="animated-word"></div>
+					<div class="welcome-text">
+						<div id="user-name" class="user-name"></div>
+						<button id="logout-btn" class="btn">تسجيل الخروج</button>
+					</div>
+				</div>
+			</div>
+
+			<hr style="margin:1.25rem 0;border:0;border-top:1px solid rgba(11,18,32,0.06);">
+
+			<div style="margin-top:0.5rem;">
+				<div class="achievements-grid">
+
+					  <article class="achievement-card interactive-hover" data-id="winter-relief" data-cursor="large" tabindex="0">
+						<div class="ach-top">
+							<div class="ach-title">قافلة إغاثة الشتاء</div>
+							<div class="ach-badge">مكتمل</div>
+						</div>
+						<p class="ach-desc muted">تم توزيع بطانيات ومواد إغاثية على 120 عائلة.</p>
+						<div class="ach-meta">
+							<div class="progress">
+								<div class="progress-bar" style="width:100%"></div>
+							</div>
+							<small class="muted">18 ديسمبر 2025</small>
+						</div>
+					</article>
+
+					  <article class="achievement-card interactive-hover" data-id="kids-meals" tabindex="0">
+						<div class="ach-top">
+							<div class="ach-title">حملة وجبات الأطفال</div>
+							<div class="ach-badge badge-pending">جاري</div>
+						</div>
+						<p class="ach-desc muted">توفير وجبات يومية لأكثر من 400 طفل.</p>
+						<div class="ach-meta">
+							<div class="progress">
+								<div class="progress-bar" style="width:68%"></div>
+							</div>
+							<small class="muted">متوقع الانتهاء: 05 يناير 2026</small>
+						</div>
+					</article>
+
+					  <article class="achievement-card interactive-hover" data-id="school-renovation" tabindex="0">
+						<div class="ach-top">
+							<div class="ach-title">ترميم مدرسة ريفية</div>
+							<div class="ach-badge">مكتمل</div>
+						</div>
+						<p class="ach-desc muted">إصلاح الفصول وتوفير أثاث جديد لـ 6 فصول.</p>
+						<div class="ach-meta">
+							<div class="progress">
+								<div class="progress-bar" style="width:100%"></div>
+							</div>
+							<small class="muted">12 نوفمبر 2025</small>
+						</div>
+					</article>
+
+					  <article class="achievement-card interactive-hover" data-id="micro-finance" tabindex="0">
+						<div class="ach-top">
+							<div class="ach-title">حملات تمويل مصغر</div>
+							<div class="ach-badge badge-small">مباشر</div>
+						</div>
+						<p class="ach-desc muted">دعم مشاريع صغيرة لرواد أعمال محليين.</p>
+						<div class="ach-meta">
+							<div class="progress">
+								<div class="progress-bar" style="width:42%"></div>
+							</div>
+							<small class="muted">اخر تحديث: 10 ديسمبر 2025</small>
+						</div>
+					</article>
+
+				</div>
+			</div>
+
+		</section>
+	</main>
+
+	<script src="app.js"></script>
+</body>
+</html>
+

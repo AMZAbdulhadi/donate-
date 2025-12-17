@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إضافة حملة تبرع جديدة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="center">
+    <section class="card">
+      <h1 class="brand">إضافة حملة تبرع</h1>
+      <p class="muted">املأ بيانات الحملة لنشرها (ستُخزّن محليًا للاختبار).</p>
+
+      <form id="add-campaign-form" class="contact-form" novalidate>
+        <div class="field">
+          <label for="title">اسم الحملة</label>
+          <input id="title" name="title" type="text" placeholder="مثلاً: قافلة إغاثة الشتاء" required>
+        </div>
+
+        <div class="field">
+          <label for="short">وصف مختصر</label>
+          <input id="short" name="short" type="text" placeholder="سطران يوضحان الهدف" required>
+        </div>
+
+        <div class="field">
+          <label for="details">تفاصيل الحملة</label>
+          <textarea id="details" name="details" placeholder="سرد مفصل للخطة والأهداف" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="target">هدف المبلغ (رقم)</label>
+            <input id="target" name="target" type="number" min="1" placeholder="مثلاً 5000" required>
+          </div>
+          <div class="field">
+            <label for="date">تاريخ البدء أو الموعد</label>
+            <input id="date" name="date" type="date">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="image">رابط صورة (اختياري)</label>
+          <input id="image" name="image" type="text" placeholder="https://example.org/image.jpg">
+        </div>
+
+        <div class="contact-actions">
+          <button type="submit" class="btn">إنشاء الحملة</button>
+          <div id="add-feedback" class="form-note" aria-live="polite"></div>
+        </div>
+      </form>
+
+      <p style="margin-top:1rem;"><a href="home page .html" class="btn">العودة للوحة الإنجازات</a></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="add-campaign.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تواصل معنا</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="center">
+    <section class="card">
+      <h1 class="brand">تواصل معنا</h1>
+      <p class="muted">يسعدنا استقبال رسائلك واقتراحاتك. املأ النموذج وسنرد عليك في أقرب وقت.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">الاسم (اختياري)</label>
+            <input id="name" name="name" type="text" placeholder="اسمك">
+          </div>
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="subject">الموضوع</label>
+          <input id="subject" name="subject" type="text" placeholder="موضوع الرسالة" required>
+        </div>
+
+        <div class="field">
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" placeholder="اكتب رسالتك هنا" required></textarea>
+        </div>
+
+        <div class="contact-actions">
+          <button type="submit" class="btn">أرسل الرسالة</button>
+          <div id="contact-feedback" class="form-note" aria-live="polite"></div>
+        </div>
+      </form>
+
+      <p style="margin-top:1rem;" class="muted">أو راسلنا عبر البريد الإلكتروني: <a href="mailto:info@example.org">info@example.org</a></p>
+      <p style="margin-top:0.5rem;"><a href="home page .html" class="btn">العودة للوحة الإنجازات</a></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>
